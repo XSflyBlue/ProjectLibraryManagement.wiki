@@ -12,7 +12,7 @@
 - 前端重构，替换掉jsp（规划中）
 - 现代码结构如下（配置文件暂未清理）：
 
-![image-20210108181723707](images\image-20210108181723707.png)
+![image-20210108181723707](assets/image-20210108181723707.png)
 
 
 
@@ -24,7 +24,7 @@
 
     设置module中resources标记（*这里由于原项目页面文件位于webapp下，故resources folder需要包含webapp*）
 
-    ![image-20210112150353317](images\image-20210112150353317.png)
+    ![image-20210112150353317](assets/image-20210112150353317.png)
 
   
 
