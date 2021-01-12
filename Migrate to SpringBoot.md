@@ -118,33 +118,33 @@ logging.level.web=debug
 
   在这一步遇到了不少问题，比如：
 
-  - mapper找不到
+  mapper找不到
 
-    切换到springboot后，没有读取mybatis.xml文件，解决方法是在application.properties中指定mybatis.mapper-locations=classpath:**/mapper/*.xml
+  ​	切换到springboot后，没有读取mybatis.xml文件，解决方法是在application.properties中指定mybatis.mapper-locations=classpath:**/mapper/*.xml
 
-  - 数据库安全问题
+  数据库安全问题
 
-    配置useSsl和allowPublicKeyRetrieval后解决
+  ​	配置useSsl和allowPublicKeyRetrieval后解决
 
-  - 页面404
+  页面404
 
-    配置spring.mvc.view.prefix spring.mvc.view.suffix
+  ​	配置spring.mvc.view.prefix spring.mvc.view.suffix
 
-  - DEBUG下能够正常访问，打包时丢失配置文件
+  DEBUG下能够正常访问，打包时丢失配置文件
 
-    解决方法：修改pom下build->resouces标签，添加以下配置：
+  ​	解决方法：修改pom下build->resouces标签，添加以下配置：
 
-    ```xml
-    <!--build时包含resources下面的配置文件-->
-    <resource>
-        <directory>src/main/resources</directory>
-        <includes>
-            <include>**/*.properties</include>
-            <include>**/*.xml</include>
-            <include>**/*.yml</include>
-        </includes>
-        <filtering>false</filtering>
-    </resource>
-    ```
+  ```xml
+  <!--build时包含resources下面的配置文件-->
+  <resource>
+      <directory>src/main/resources</directory>
+      <includes>
+          <include>**/*.properties</include>
+          <include>**/*.xml</include>
+          <include>**/*.yml</include>
+      </includes>
+      <filtering>false</filtering>
+  </resource>
+  ```
 
-    
+  
