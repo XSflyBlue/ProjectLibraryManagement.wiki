@@ -111,7 +111,7 @@
   spring.mail.properties.mail.smtp.ssl.enable=true
   spring.mail.protocol=smtp
   #日志
-logging.level.web=debug
+  logging.level.web=debug
   
   ```
   
